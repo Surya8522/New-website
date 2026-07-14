@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgriAI | Smart Farming Assistant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#0B3D20,#1E8449,#52BE80);
+    overflow:hidden;
+}
+
+/* Background Circles */
+body::before{
+    content:"";
+    position:absolute;
+    width:450px;
+    height:450px;
+    background:rgba(255,255,255,.08);
+    border-radius:50%;
+    top:-150px;
+    left:-150px;
+}
+
+body::after{
+    content:"";
+    position:absolute;
+    width:380px;
+    height:380px;
+    background:rgba(255,255,255,.08);
+    border-radius:50%;
+    bottom:-120px;
+    right:-120px;
+}
+
+.login-box{
+    width:420px;
+    padding:45px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.25);
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+    color:#fff;
+    z-index:1;
+}
+
+.logo{
+    width:90px;
+    height:90px;
+    margin:auto;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+h2{
+    text-align:center;
+    font-size:28px;
+    font-weight:600;
+}
+
+.subtitle{
+    text-align:center;
+    color:#E8F8F5;
+    margin:10px 0 30px;
+    font-size:14px;
+}
+
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-size:14px;
+}
+
+.input-group input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:rgba(255,255,255,.18);
+    color:#fff;
+    font-size:15px;
+    outline:none;
+}
+
+.input-group input::placeholder{
+    color:#e8f5e9;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+    font-size:13px;
+}
+
+.options a{
+    color:#fff;
+    text-decoration:none;
+}
+
+.options a:hover{
+    text-decoration:underline;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#F4D03F;
+    color:#145A32;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#F7DC6F;
+    transform:translateY(-2px);
+}
+
+.footer{
+    margin-top:25px;
+    text-align:center;
+    font-size:14px;
+}
+
+.footer a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.footer a:hover{
+    text-decoration:underline;
+}
+
+.tagline{
+    text-align:center;
+    margin-top:18px;
+    font-size:13px;
+    color:#D5F5E3;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+    <div class="logo">🌾</div>
+
+    <h2>AgriAI Assistant</h2>
+
+    <p class="subtitle">
+        Smart AI Agent for Modern Agriculture
+    </p>
+
+    <form action="dashboard.html">
+
+        <div class="input-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="farmer@example.com" required>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+        </div>
+
+        <div class="options">
+            <label>
+                <input type="checkbox">
+                Remember Me
+            </label>
+
+            <a href="#">Forgot Password?</a>
+        </div>
+
+        <button type="submit">
+            Login to AgriAI
+        </button>
+
+    </form>
+
+    <div class="footer">
+        New User?
+        <a href="#">Create Account</a>
+    </div>
+
+    <div class="tagline">
+        🌱 Crop Advice • 🌦 Weather Insights • 🐛 Disease Detection • 📈 Yield Prediction
+    </div>
+
+</div>
+
+</body>
+</html>
